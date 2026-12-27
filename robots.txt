@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://stormzhai.github.io/running_page/sitemap/sitemap-index.xml
-Host: https://stormzhai.github.io

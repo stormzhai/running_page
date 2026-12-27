@@ -1,0 +1,445 @@
+{
+  "_RouteLoadError-AyrAKT46.js": {
+    "file": "assets/RouteLoadError-AyrAKT46.js",
+    "name": "RouteLoadError",
+    "imports": [
+      "index.html"
+    ]
+  },
+  "_RouteMap-DmSiwhUA.js": {
+    "file": "assets/RouteMap-DmSiwhUA.js",
+    "name": "RouteMap",
+    "imports": [
+      "_rolldown-runtime-S-ySWqyJ.js",
+      "index.html",
+      "_react-eV9h70qI.js"
+    ],
+    "dynamicImports": [
+      "node_modules/.pnpm/html-to-image@1.11.13/node_modules/html-to-image/es/index.js",
+      "src/components/RouteMapCanvas.tsx"
+    ]
+  },
+  "_SimpleBarChart-DRFLifcC.js": {
+    "file": "assets/SimpleBarChart-DRFLifcC.js",
+    "name": "SimpleBarChart",
+    "imports": [
+      "_rolldown-runtime-S-ySWqyJ.js",
+      "index.html",
+      "_react-eV9h70qI.js"
+    ]
+  },
+  "_ThemePresetSwitcher-BTuoN7sb.js": {
+    "file": "assets/ThemePresetSwitcher-BTuoN7sb.js",
+    "name": "ThemePresetSwitcher",
+    "imports": [
+      "index.html"
+    ]
+  },
+  "_activities-meta-Budht9Lk.bin": {
+    "file": "assets/activities-meta-Budht9Lk.bin",
+    "src": "_activities-meta-Budht9Lk.bin"
+  },
+  "_activities-polylines-DFyuedWH.json": {
+    "file": "assets/activities-polylines-DFyuedWH.json",
+    "src": "_activities-polylines-DFyuedWH.json"
+  },
+  "_const-DkL2qeHI.js": {
+    "file": "assets/const-DkL2qeHI.js",
+    "name": "const"
+  },
+  "_geoUtils-HXCMYh6x.js": {
+    "file": "assets/geoUtils-HXCMYh6x.js",
+    "name": "geoUtils",
+    "imports": [
+      "index.html",
+      "_polyline-CVGoCmw9.js",
+      "_utils-OCNWRoAx.js",
+      "_const-DkL2qeHI.js"
+    ],
+    "dynamicImports": [
+      "src/themes/classic/static/run_countries.ts"
+    ],
+    "assets": [
+      "assets/world.zh-CrAdl_WO.json"
+    ]
+  },
+  "_mapStyle-CsNDA3cg.css": {
+    "file": "assets/mapStyle-CsNDA3cg.css",
+    "src": "_mapStyle-CsNDA3cg.css"
+  },
+  "_mapStyle-DSGOd9qk.js": {
+    "file": "assets/mapStyle-DSGOd9qk.js",
+    "name": "mapStyle",
+    "imports": [
+      "_rolldown-runtime-S-ySWqyJ.js",
+      "_react-eV9h70qI.js",
+      "_polyline-CVGoCmw9.js"
+    ],
+    "css": [
+      "assets/mapStyle-CsNDA3cg.css"
+    ]
+  },
+  "_maplibre-gl-Q_SN8QFJ.js": {
+    "file": "assets/maplibre-gl-Q_SN8QFJ.js",
+    "name": "maplibre-gl",
+    "imports": [
+      "_rolldown-runtime-S-ySWqyJ.js"
+    ]
+  },
+  "_polyline-CVGoCmw9.js": {
+    "file": "assets/polyline-CVGoCmw9.js",
+    "name": "polyline"
+  },
+  "_react-eV9h70qI.js": {
+    "file": "assets/react-eV9h70qI.js",
+    "name": "react",
+    "imports": [
+      "_rolldown-runtime-S-ySWqyJ.js"
+    ]
+  },
+  "_rolldown-runtime-S-ySWqyJ.js": {
+    "file": "assets/rolldown-runtime-S-ySWqyJ.js",
+    "name": "rolldown-runtime"
+  },
+  "_svgUtils-CPihud12.js": {
+    "file": "assets/svgUtils-CPihud12.js",
+    "name": "svgUtils",
+    "imports": [
+      "_rolldown-runtime-S-ySWqyJ.js",
+      "index.html",
+      "_react-eV9h70qI.js",
+      "_utils-OCNWRoAx.js"
+    ],
+    "dynamicImports": [
+      "assets/year_summary_2015.svg",
+      "assets/year_summary_2016.svg",
+      "assets/year_summary_2017.svg",
+      "assets/year_summary_2018.svg",
+      "assets/year_summary_2019.svg",
+      "assets/year_summary_2020.svg",
+      "assets/year_summary_2021.svg",
+      "assets/year_summary_2022.svg",
+      "assets/year_summary_2023.svg",
+      "assets/year_summary_2024.svg",
+      "assets/year_summary_2025.svg",
+      "assets/year_summary_2026.svg",
+      "assets/github.svg",
+      "assets/grid.svg"
+    ]
+  },
+  "_utils-OCNWRoAx.js": {
+    "file": "assets/utils-OCNWRoAx.js",
+    "name": "utils",
+    "imports": [
+      "index.html",
+      "_const-DkL2qeHI.js"
+    ]
+  },
+  "assets/github.svg": {
+    "file": "assets/github-DiNYwQ-8.js",
+    "name": "github",
+    "src": "assets/github.svg",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-S-ySWqyJ.js",
+      "_react-eV9h70qI.js"
+    ]
+  },
+  "assets/grid.svg": {
+    "file": "assets/grid-CIm5g3zg.js",
+    "name": "grid",
+    "src": "assets/grid.svg",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-S-ySWqyJ.js",
+      "_react-eV9h70qI.js"
+    ]
+  },
+  "assets/year_summary_2015.svg": {
+    "file": "assets/year_summary_2015-GsgphTBC.js",
+    "name": "year_summary_2015",
+    "src": "assets/year_summary_2015.svg",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-S-ySWqyJ.js",
+      "_react-eV9h70qI.js"
+    ]
+  },
+  "assets/year_summary_2016.svg": {
+    "file": "assets/year_summary_2016-VDuiwRTX.js",
+    "name": "year_summary_2016",
+    "src": "assets/year_summary_2016.svg",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-S-ySWqyJ.js",
+      "_react-eV9h70qI.js"
+    ]
+  },
+  "assets/year_summary_2017.svg": {
+    "file": "assets/year_summary_2017-BK09vXTI.js",
+    "name": "year_summary_2017",
+    "src": "assets/year_summary_2017.svg",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-S-ySWqyJ.js",
+      "_react-eV9h70qI.js"
+    ]
+  },
+  "assets/year_summary_2018.svg": {
+    "file": "assets/year_summary_2018-CyxtpuIQ.js",
+    "name": "year_summary_2018",
+    "src": "assets/year_summary_2018.svg",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-S-ySWqyJ.js",
+      "_react-eV9h70qI.js"
+    ]
+  },
+  "assets/year_summary_2019.svg": {
+    "file": "assets/year_summary_2019-BzLeHHyP.js",
+    "name": "year_summary_2019",
+    "src": "assets/year_summary_2019.svg",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-S-ySWqyJ.js",
+      "_react-eV9h70qI.js"
+    ]
+  },
+  "assets/year_summary_2020.svg": {
+    "file": "assets/year_summary_2020-CLw-0wz6.js",
+    "name": "year_summary_2020",
+    "src": "assets/year_summary_2020.svg",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-S-ySWqyJ.js",
+      "_react-eV9h70qI.js"
+    ]
+  },
+  "assets/year_summary_2021.svg": {
+    "file": "assets/year_summary_2021-BtaFd6Wk.js",
+    "name": "year_summary_2021",
+    "src": "assets/year_summary_2021.svg",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-S-ySWqyJ.js",
+      "_react-eV9h70qI.js"
+    ]
+  },
+  "assets/year_summary_2022.svg": {
+    "file": "assets/year_summary_2022-DxMr2VGU.js",
+    "name": "year_summary_2022",
+    "src": "assets/year_summary_2022.svg",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-S-ySWqyJ.js",
+      "_react-eV9h70qI.js"
+    ]
+  },
+  "assets/year_summary_2023.svg": {
+    "file": "assets/year_summary_2023-d6LwoF8-.js",
+    "name": "year_summary_2023",
+    "src": "assets/year_summary_2023.svg",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-S-ySWqyJ.js",
+      "_react-eV9h70qI.js"
+    ]
+  },
+  "assets/year_summary_2024.svg": {
+    "file": "assets/year_summary_2024-cI0S75-p.js",
+    "name": "year_summary_2024",
+    "src": "assets/year_summary_2024.svg",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-S-ySWqyJ.js",
+      "_react-eV9h70qI.js"
+    ]
+  },
+  "assets/year_summary_2025.svg": {
+    "file": "assets/year_summary_2025-DNITBBIy.js",
+    "name": "year_summary_2025",
+    "src": "assets/year_summary_2025.svg",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-S-ySWqyJ.js",
+      "_react-eV9h70qI.js"
+    ]
+  },
+  "assets/year_summary_2026.svg": {
+    "file": "assets/year_summary_2026-CBDKMU2i.js",
+    "name": "year_summary_2026",
+    "src": "assets/year_summary_2026.svg",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-S-ySWqyJ.js",
+      "_react-eV9h70qI.js"
+    ]
+  },
+  "index.html": {
+    "file": "assets/index-D0IOQ2pD.js",
+    "name": "index",
+    "src": "index.html",
+    "isEntry": true,
+    "imports": [
+      "_rolldown-runtime-S-ySWqyJ.js",
+      "_react-eV9h70qI.js"
+    ],
+    "dynamicImports": [
+      "src/themes/dashboard/index.tsx",
+      "src/themes/classic/index.tsx"
+    ]
+  },
+  "node_modules/.pnpm/html-to-image@1.11.13/node_modules/html-to-image/es/index.js": {
+    "file": "assets/es-D5jgzJ5t.js",
+    "name": "es",
+    "src": "node_modules/.pnpm/html-to-image@1.11.13/node_modules/html-to-image/es/index.js",
+    "isDynamicEntry": true
+  },
+  "src/components/RouteMapCanvas.tsx": {
+    "file": "assets/RouteMapCanvas-ra2vcQv6.js",
+    "name": "RouteMapCanvas",
+    "src": "src/components/RouteMapCanvas.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-S-ySWqyJ.js",
+      "index.html",
+      "_mapStyle-DSGOd9qk.js",
+      "_maplibre-gl-Q_SN8QFJ.js",
+      "_react-eV9h70qI.js",
+      "_RouteLoadError-AyrAKT46.js",
+      "_polyline-CVGoCmw9.js"
+    ],
+    "css": [
+      "assets/RouteMapCanvas-BHjc0LTl.css"
+    ]
+  },
+  "src/components/SummaryPage.tsx": {
+    "file": "assets/SummaryPage-CHnMa_z4.js",
+    "name": "SummaryPage",
+    "src": "src/components/SummaryPage.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-S-ySWqyJ.js",
+      "index.html",
+      "_react-eV9h70qI.js",
+      "_SimpleBarChart-DRFLifcC.js"
+    ]
+  },
+  "src/components/TracksPage.tsx": {
+    "file": "assets/TracksPage-xBDWV0mV.js",
+    "name": "TracksPage",
+    "src": "src/components/TracksPage.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-S-ySWqyJ.js",
+      "index.html",
+      "_react-eV9h70qI.js",
+      "_RouteLoadError-AyrAKT46.js",
+      "_RouteMap-DmSiwhUA.js",
+      "_polyline-CVGoCmw9.js"
+    ]
+  },
+  "src/themes/classic/components/RoutePreview/index.tsx": {
+    "file": "assets/RoutePreview-DbJuhAx2.js",
+    "name": "RoutePreview",
+    "src": "src/themes/classic/components/RoutePreview/index.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-S-ySWqyJ.js",
+      "index.html",
+      "_geoUtils-HXCMYh6x.js",
+      "_react-eV9h70qI.js",
+      "_const-DkL2qeHI.js"
+    ],
+    "css": [
+      "assets/RoutePreview-BC5N3twt.css"
+    ]
+  },
+  "src/themes/classic/index.tsx": {
+    "file": "assets/classic-ph3sgYCJ.js",
+    "name": "classic",
+    "src": "src/themes/classic/index.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-S-ySWqyJ.js",
+      "index.html",
+      "_svgUtils-CPihud12.js",
+      "_geoUtils-HXCMYh6x.js",
+      "_mapStyle-DSGOd9qk.js",
+      "_maplibre-gl-Q_SN8QFJ.js",
+      "_react-eV9h70qI.js",
+      "_ThemePresetSwitcher-BTuoN7sb.js",
+      "_utils-OCNWRoAx.js",
+      "_const-DkL2qeHI.js"
+    ],
+    "dynamicImports": [
+      "_maplibre-gl-Q_SN8QFJ.js",
+      "src/themes/classic/pages/summary.tsx"
+    ],
+    "css": [
+      "assets/classic-BPuJb130.css"
+    ]
+  },
+  "src/themes/classic/pages/summary.tsx": {
+    "file": "assets/summary-DeHMGVN4.js",
+    "name": "summary",
+    "src": "src/themes/classic/pages/summary.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-S-ySWqyJ.js",
+      "index.html",
+      "_svgUtils-CPihud12.js",
+      "_react-eV9h70qI.js",
+      "_SimpleBarChart-DRFLifcC.js",
+      "_ThemePresetSwitcher-BTuoN7sb.js",
+      "_utils-OCNWRoAx.js",
+      "_const-DkL2qeHI.js"
+    ],
+    "dynamicImports": [
+      "src/themes/classic/components/RoutePreview/index.tsx"
+    ],
+    "css": [
+      "assets/summary-DDBH3FeV.css"
+    ]
+  },
+  "src/themes/classic/static/run_countries.ts": {
+    "file": "assets/run_countries-DRL5LF9G.js",
+    "name": "run_countries",
+    "src": "src/themes/classic/static/run_countries.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "_const-DkL2qeHI.js"
+    ]
+  },
+  "src/themes/classic/static/world.zh.json": {
+    "file": "assets/world.zh-CrAdl_WO.json",
+    "src": "src/themes/classic/static/world.zh.json"
+  },
+  "src/themes/dashboard/index.tsx": {
+    "file": "assets/dashboard-CUz13tdN.js",
+    "name": "dashboard",
+    "src": "src/themes/dashboard/index.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-S-ySWqyJ.js",
+      "index.html",
+      "_react-eV9h70qI.js",
+      "_RouteMap-DmSiwhUA.js",
+      "_ThemePresetSwitcher-BTuoN7sb.js"
+    ],
+    "dynamicImports": [
+      "virtual:china-provinces-paths",
+      "src/components/TracksPage.tsx",
+      "src/components/SummaryPage.tsx"
+    ],
+    "css": [
+      "assets/dashboard-CFUkCxGZ.css"
+    ]
+  },
+  "virtual:china-provinces-paths": {
+    "file": "assets/_virtual_china-provinces-paths-DSL40G2S.js",
+    "name": "_virtual_china-provinces-paths",
+    "src": "virtual:china-provinces-paths",
+    "isDynamicEntry": true
+  }
+}
